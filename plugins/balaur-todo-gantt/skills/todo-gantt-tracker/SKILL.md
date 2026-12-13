@@ -26,4 +26,4 @@ Trigger: "create a to do list Gantt chart" (or "GANNT"), "make me a to-do list f
 ## Style
 Space Grotesk headings + Inter, cobalt #1240e0 title strip, pale #eef2ff zones, light and dark, 44px tap targets, phone friendly.
 
-Reference template (blank, with logo): template_index.html in this folder.
+Reference template (blank, with logo): template.md in this folder. It holds the whole HTML page in one code block; use that HTML as the starting point.

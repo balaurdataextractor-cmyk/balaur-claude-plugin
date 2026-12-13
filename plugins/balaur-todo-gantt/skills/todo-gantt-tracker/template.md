@@ -1,3 +1,8 @@
+# Reference template: To-Do + Gantt tracker page
+
+Blank page with the Balaur Data Extractor logo. Copy the HTML below as the starting point for the page, then fill the data array as SKILL.md describes.
+
+```html
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>To-Do + Gantt tracker</title>
@@ -83,3 +88,5 @@ const row=(lab,inner)=>`<div style="display:grid;grid-template-columns:minmax(0,
 document.getElementById('g').innerHTML=row('',`<div style="position:absolute;inset:4px 0">${ticks}</div>`)+L.map(([n,s,a,b])=>{const p=pct(s);return row(n,`<div style="position:absolute;left:${a*w}%;width:${(b-a+1)*w}%;top:4px;bottom:4px;background:light-dark(#b9c8ff,#2b3d8f);border-radius:5px;overflow:hidden"><div style="height:100%;width:${p}%;background:var(--cob)"></div></div><span style="position:absolute;right:6px;top:4px;font-size:13px;font-weight:600">${p}%</span>`)}).join('')+MS.map(([n,d])=>row(n,`<div style="position:absolute;left:calc(${(d+.5)*w}% - 8px);top:6px;width:16px;height:16px;background:#e0a800;transform:rotate(45deg)"></div>`)).join('');}
 gantt();
 }</script></body></html>
+
+```
