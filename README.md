@@ -11,7 +11,7 @@ This repository holds two separate plugins:
 | Plugin | What it is | Needs Balaur? |
 |---|---|---|
 | **Balaur Data Extractor** (this folder) | Claude works with the tables in Balaur on your PC | Yes, Windows |
-| **[To-Do + Gantt Tracker](plugins/balaur-todo-gantt)** | A to-do list with a Gantt chart, built inside Claude for any project | No |
+| **[To-Do + Gantt Tracker](plugins/todo-gantt-tracker)** | A to-do list with a Gantt chart, built inside Claude for any project | No |
 
 ## Install
 

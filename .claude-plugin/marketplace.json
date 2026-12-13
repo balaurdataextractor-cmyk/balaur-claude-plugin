@@ -12,7 +12,7 @@
     },
     {
       "name": "balaur-todo-gantt",
-      "source": "./plugins/balaur-todo-gantt",
+      "source": "./plugins/todo-gantt-tracker",
       "description": "Turn any project into a to-do page with a Gantt timeline, calendar and reminders, inside Claude. No other software needed."
     }
   ],
