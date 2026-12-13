@@ -1,11 +1,11 @@
 ---
 name: todo-gantt-tracker
-description: Use when the user says "create a to do list GANNT chart" (or Gantt): build a pinned to-do page with ranked tasks, beginner sub-steps, Gantt timeline, calendar and reminders, branded Created by Balaur Data Extractor.
+description: Use when the user asks for a to-do list, task list, task tracker, project plan, checklist with dates, or a Gantt (or "GANNT") chart for any project, for example "create a to do list Gantt chart". Builds one to-do page with ranked tasks, beginner sub-steps, a Gantt timeline, a calendar and reminders, branded Created by Balaur Data Extractor. Also use to update that page when the user says a task is done or adds tasks.
 ---
 
 # To-do list + Gantt tracker (by Balaur Data Extractor)
 
-Trigger: "create a to do list GANNT chart" or similar for any project.
+Trigger: "create a to do list Gantt chart" (or "GANNT"), "make me a to-do list for ...", "plan this project with a Gantt chart", "track my tasks", or similar for any project. Also: "mark X done", "add a task", "move the date of ..." on a page built with this skill.
 
 ## Build one HTML page with
 1. Header with the project name, the Balaur Data Extractor logo, and a footer line "Created by Balaur Data Extractor" linking https://balaurdataextractor.com.

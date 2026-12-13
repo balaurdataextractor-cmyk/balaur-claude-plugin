@@ -9,9 +9,14 @@
       "name": "balaur-data-extractor",
       "source": "./",
       "description": "Ask Claude about the bills, receipts, invoices and tax work in Balaur Data Extractor on your Windows PC."
+    },
+    {
+      "name": "balaur-todo-gantt",
+      "source": "./plugins/balaur-todo-gantt",
+      "description": "Turn any project into a to-do page with a Gantt timeline, calendar and reminders, inside Claude. No other software needed."
     }
   ],
   "metadata": {
-    "description": "Balaur Data Extractor plugins for Claude."
+    "description": "Plugins for Claude from Balaur Data."
   }
 }

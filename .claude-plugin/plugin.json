@@ -1,8 +1,8 @@
 {
   "name": "balaur-data-extractor",
   "displayName": "Balaur Data Extractor",
-  "version": "1.1.2",
-  "description": "Ask Claude about the bills, receipts, invoices, logbook and tax work in Balaur Data Extractor on your Windows PC: totals, GST and BAS quarters, due bills, doubles and missing ABNs. Everything stays on your computer. Also makes a to-do list with a Gantt chart for any project.",
+  "version": "1.2.0",
+  "description": "Ask Claude about the bills, receipts, invoices, logbook and tax work in Balaur Data Extractor on your Windows PC: totals, GST and BAS quarters, due bills, doubles and missing ABNs, rules, clean-up and exports. Everything stays on your computer.",
   "author": {
     "name": "Balaur Data",
     "url": "https://balaurdataextractor.com"
@@ -18,19 +18,8 @@
     "gst",
     "bas",
     "australia",
-    "tax",
-    "todo",
-    "gantt"
+    "tax"
   ],
-  "mcpServers": {
-    "balaur-pc": {
-      "command": "${LOCALAPPDATA}/BalaurDataExtractor/BalaurClaudeLink.exe",
-      "args": [],
-      "env": {
-        "BALAUR_CLIENT": "claude-plugin"
-      }
-    }
-  },
   "network": {
     "hosts": [
       "127.0.0.1"
