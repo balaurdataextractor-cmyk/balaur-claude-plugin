@@ -1,0 +1,17 @@
+{
+  "name": "balaur",
+  "owner": {
+    "name": "Balaur Data",
+    "url": "https://balaurdataextractor.com"
+  },
+  "plugins": [
+    {
+      "name": "balaur-data-extractor",
+      "source": "./",
+      "description": "Ask Claude about the bills, receipts, invoices and tax work in Balaur Data Extractor on your Windows PC."
+    }
+  ],
+  "metadata": {
+    "description": "Balaur Data Extractor plugins for Claude."
+  }
+}

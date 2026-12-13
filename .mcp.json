@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "balaur-pc": {
+      "command": "${LOCALAPPDATA}/BalaurDataExtractor/BalaurClaudeLink.exe",
+      "args": [],
+      "env": {
+        "BALAUR_CLIENT": "claude-plugin"
+      }
+    }
+  }
+}
