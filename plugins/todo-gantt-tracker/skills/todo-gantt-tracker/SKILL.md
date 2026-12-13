@@ -1,14 +1,14 @@
 ---
 name: todo-gantt-tracker
-description: Use when the user asks for a to-do list, task list, task tracker, project plan, checklist with dates, or a Gantt (or "GANNT") chart for any project, for example "create a to do list Gantt chart". Builds one to-do page with ranked tasks, beginner sub-steps, a Gantt timeline, a calendar and reminders, branded Created by Balaur Data Extractor. Also use to update that page when the user says a task is done or adds tasks.
+description: Use when the user asks for a to-do list, task list, task tracker, project plan, checklist with dates, or a Gantt (or "GANNT") chart for any project, for example "create a to do list Gantt chart". Builds one to-do page with ranked tasks, beginner sub-steps, a Gantt timeline, a calendar and reminders. Also use to update that page when the user says a task is done or adds tasks.
 ---
 
-# To-do list + Gantt tracker (by Balaur Data Extractor)
+# To-do list + Gantt tracker
 
 Trigger: "create a to do list Gantt chart" (or "GANNT"), "make me a to-do list for ...", "plan this project with a Gantt chart", "track my tasks", or similar for any project. Also: "mark X done", "add a task", "move the date of ..." on a page built with this skill.
 
 ## Build one HTML page with
-1. Header with the project name, a round "B" badge for Balaur Data Extractor (no embedded images), and a footer line "Created by Balaur Data Extractor" linking https://balaurdataextractor.com.
+1. Header with the project name and a one-line subtitle, and a footer line with the last-updated date. Add no logo, badge, brand name or promotional link of anyone (no "Created by ..."), unless the user asks for their own branding.
 2. Gantt timeline at the top: one bar per area of work across real dates, bar fill = % of that area's tasks ticked, red line for today, gold diamonds for milestones (mark estimates "(est.)").
 3. Calendar (month grid) showing due dates and milestones, today highlighted.
 4. Reminders: tasks can carry a due date; overdue red, due today amber. Offer to set real reminders for key dates.
@@ -26,4 +26,4 @@ Trigger: "create a to do list Gantt chart" (or "GANNT"), "make me a to-do list f
 ## Style
 Space Grotesk headings + Inter, cobalt #1240e0 title strip, pale #eef2ff zones, light and dark, 44px tap targets, phone friendly.
 
-Reference template (blank, with the B badge): template.md in this folder. It holds the whole HTML page in one code block; use that HTML as the starting point.
+Reference template (blank): template.md in this folder. It holds the whole HTML page in one code block; use that HTML as the starting point.

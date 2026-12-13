@@ -1,12 +1,12 @@
 # Reference template: To-Do + Gantt tracker page
 
-Blank page with the Balaur Data Extractor logo. Copy the HTML below as the starting point for the page, then fill the data array as SKILL.md describes.
+Blank page. Copy the HTML below as the starting point for the page, then fill the data array as SKILL.md describes.
 
 ```html
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>To-Do + Gantt tracker</title>
-<meta name="claude:search" content="A free to-do list with a Gantt timeline. Tasks are ranked by priority with foldable step-by-step instructions and copy buttons, and timeline bars fill as you tick tasks off. Like a simple project planner or task board, created by Balaur Data Extractor.">
+<meta name="claude:search" content="A free to-do list with a Gantt timeline. Tasks are ranked by priority with foldable step-by-step instructions and copy buttons, and timeline bars fill as you tick tasks off. Like a simple project planner or task board.">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#111,#e8ebf5);--zone:light-dark(#eef2ff,#141a30);--cob:#1240e0;--mut:light-dark(#555,#9aa3bd)}
@@ -41,7 +41,7 @@ li.cmd code{flex:1}
 li.cmd button{flex:none;min-height:36px;padding:0 12px;border:0;border-radius:6px;background:var(--cob);color:#fff;font:600 14px Inter;cursor:pointer}
 .note{font-size:13px;color:var(--mut)}
 </style></head><body>
-<header><div style="display:flex;gap:14px;align-items:center"><span aria-label="Balaur Data Extractor" style="flex:none;width:56px;height:56px;border-radius:50%;background:#fff;color:#1240e0;display:flex;align-items:center;justify-content:center;font:700 28px 'Space Grotesk',sans-serif">B</span><div><h1>To-Do + Gantt tracker</h1><p>Tap a heading to see its steps. Items marked your call need your answer. Ticks are saved on this device. Add your own tasks below.</p></div></div></header>
+<header><div style="display:flex;gap:14px;align-items:center"><div><h1>To-Do + Gantt tracker</h1><p>Tap a heading to see its steps. Items marked your call need your answer. Ticks are saved on this device. Add your own tasks below.</p></div></div></header>
 <section id="tl" style="max-width:900px;margin:auto;padding:16px 16px 0"><h2 style="font:600 22px 'Space Grotesk',sans-serif;margin:0 0 4px">Timeline</h2><p class="note" style="margin:0 0 10px">Bars are planned dates. The dark fill shows how many steps are done. The red line is today.</p><div id="g"></div></section>
 <section style="max-width:900px;margin:auto;padding:16px 16px 0"><form id="f" style="display:grid;gap:8px;background:var(--zone);padding:12px;border-radius:10px">
 <div style="display:flex;gap:8px;flex-wrap:wrap"><input id="ft" required placeholder="Add a task" style="flex:1 1 220px;font:16px Inter;padding:10px;border-radius:6px;border:1px solid #b9c8ff">
@@ -49,7 +49,7 @@ li.cmd button{flex:none;min-height:36px;padding:0 12px;border:0;border-radius:6p
 <button style="min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--cob);color:#fff;font:600 16px Inter">Add</button></div>
 <textarea id="fs" rows="2" placeholder="Steps, one per line (optional). Start a line with $ for a copy box." style="font:16px Inter;padding:10px;border-radius:6px;border:1px solid #b9c8ff"></textarea></form></section>
 <main id="m"></main>
-<p class="note" style="max-width:900px;margin:0 auto;padding:0 16px 24px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:50%;background:#1240e0;color:#fff;display:inline-flex;align-items:center;justify-content:center;font:700 14px 'Space Grotesk',sans-serif">B</span><span>Created by <a href="https://balaurdataextractor.com" style="color:inherit;font-weight:600">Balaur Data Extractor</a> · Last updated 12 Dec 2026, 9:15 AM.</span></p>
+<p class="note" style="max-width:900px;margin:0 auto;padding:0 16px 24px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span>Last updated 12 Dec 2026, 9:15 AM.</span></p>
 <script>{
 const X0='';
 const A={p:"Plan",d:"Build",w:"Website",c:"Marketing"};

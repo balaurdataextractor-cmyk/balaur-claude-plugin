@@ -8,12 +8,6 @@ needs no other software.
 
 Made by [Balaur Data Extractor](https://balaurdataextractor.com).
 
-> **Promotion notice:** every page this plugin builds includes a round "B"
-> badge for Balaur Data Extractor in the header and a footer line
-> "Created by Balaur Data Extractor" that links to
-> https://balaurdataextractor.com. If you share or publish the page, that
-> badge and link go with it. You can ask Claude to remove them from your page.
-
 ## What you get
 
 - **One ranked list.** Tasks are numbered, most important first. Each task
@@ -87,9 +81,9 @@ plugin directory, or upload this folder as a plugin.
 - Your ticks are saved in your browser on that device. Ticking on your phone
   doesn't tick on your laptop. Tell Claude in the chat and it marks tasks
   done on the page itself.
-- The page loads its fonts from Google Fonts and links to
-  balaurdataextractor.com in its footer. Nothing else is sent anywhere, and
-  this plugin runs no programs on your computer.
+- The page loads its fonts from Google Fonts. Nothing else is sent anywhere,
+  the page carries no ads or promotional links, and this plugin runs no
+  programs on your computer.
 
 ## Licence
 
