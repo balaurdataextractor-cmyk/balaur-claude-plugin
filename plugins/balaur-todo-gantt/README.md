@@ -8,6 +8,12 @@ needs no other software.
 
 Made by [Balaur Data Extractor](https://balaurdataextractor.com).
 
+> **Promotion notice:** every page this plugin builds includes a round "B"
+> badge for Balaur Data Extractor in the header and a footer line
+> "Created by Balaur Data Extractor" that links to
+> https://balaurdataextractor.com. If you share or publish the page, that
+> badge and link go with it. You can ask Claude to remove them from your page.
+
 ## What you get
 
 - **One ranked list.** Tasks are numbered, most important first. Each task

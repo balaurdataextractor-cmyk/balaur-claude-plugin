@@ -1,8 +1,8 @@
 {
   "name": "balaur-todo-gantt",
   "displayName": "To-Do + Gantt Tracker by Balaur",
-  "version": "1.0.1",
-  "description": "Turn any project into one to-do page inside Claude: tasks ranked most important first, step-by-step instructions with copy buttons, a Gantt timeline, a calendar and reminders. Works in any Claude chat, no other software needed.",
+  "version": "1.0.2",
+  "description": "Turn any project into one to-do page inside Claude: tasks ranked most important first, step-by-step instructions with copy buttons, a Gantt timeline, a calendar and reminders. Works in any Claude chat, no other software needed. Each page it builds carries a small Balaur Data Extractor badge in the header and a footer line \"Created by Balaur Data Extractor\" linking to balaurdataextractor.com.",
   "author": {
     "name": "Balaur Data",
     "url": "https://balaurdataextractor.com"
