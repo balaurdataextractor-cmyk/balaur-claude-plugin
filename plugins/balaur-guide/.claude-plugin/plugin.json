@@ -1,0 +1,26 @@
+{
+  "name": "balaur-bookkeeping-guide",
+  "displayName": "Bookkeeping with Balaur",
+  "version": "1.0.0",
+  "description": "Helps Claude work well with Balaur Data Extractor: GST and BAS quarters, due bills, doubles and missing ABNs, sorting folders of bills, bank matching and accountant packs. Instructions only. It needs the Balaur app and its Claude extension or connector.",
+  "author": {
+    "name": "Balaur Data",
+    "url": "https://balaurdataextractor.com"
+  },
+  "homepage": "https://balaurdataextractor.com/claude",
+  "documentationUrl": "https://github.com/balaurdataextractor-cmyk/balaur-claude-plugin/tree/main/plugins/balaur-guide#readme",
+  "privacyPolicyUrl": "https://balaurdataextractor.com/privacy.html",
+  "supportUrl": "https://balaurdataextractor.com/claude",
+  "repository": "https://github.com/balaurdataextractor-cmyk/balaur-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "bookkeeping",
+    "receipts",
+    "bills",
+    "invoices",
+    "gst",
+    "bas",
+    "tax",
+    "australia"
+  ]
+}
