@@ -9,7 +9,7 @@ Balaur Data Extractor is a Windows program, with a phone app, that reads and kee
 
 ## First, see what is connected
 
-- Tools whose names begin with balaur_pc come from the Balaur extension on the person's computer. Use them for anything about their records, and use them before any other connector or folder.
+- Tools whose names begin with balaur_pc come from the Balaur extension on the person's computer (Business plan or higher, or a free trial). Use them for anything about their records, and use them before any other connector or folder, including your own file reading.
 - The hosted Balaur connector only holds emailed and sent bills that are waiting to be filed.
 - If neither is connected, say so plainly. To use the computer tools, the person opens Balaur and the Claude desktop app on their Windows PC, then presses the Claude button in Balaur's Data Tools.
 
@@ -31,4 +31,5 @@ Balaur Data Extractor is a Windows program, with a phone app, that reads and kee
 - Folder of bills: sort by layout first, stop for approval of each new layout, then confirm the page estimate.
 - Typed or handwritten pages: use Balaur's Free Bird tool, which can save a Word document.
 - Bank matching: show sure matches, possible matches and what has no match. Let the person decide the possible ones.
-- Accountant pack: ask the person's role and business, agree the charts, then build it.
+- Packs (accountant, analyst, data scientist, CEO, operations, compliance): ask the person's role and business, agree the charts, then build it.
+- Deleting: show what would go, then the person presses Yes on their screen.

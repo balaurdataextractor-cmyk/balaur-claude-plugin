@@ -4,7 +4,7 @@ Instructions that help Claude work well with Balaur Data Extractor: GST and BAS 
 
 ## What you need
 
-- Balaur Data Extractor on a Windows PC, with a subscription or trial.
+- Balaur Data Extractor on a Windows PC. Balaur Agents need the Business plan or higher; a free trial includes 20 agent actions.
 - The Balaur extension in Claude Desktop (press the Claude button in Balaur's Data Tools), or the Balaur connector for bills you email or send.
 
 ## Install

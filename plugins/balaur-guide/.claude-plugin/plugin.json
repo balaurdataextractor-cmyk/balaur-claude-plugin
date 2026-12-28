@@ -1,7 +1,7 @@
 {
   "name": "balaur-bookkeeping-guide",
   "displayName": "Bookkeeping with Balaur",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Helps Claude work well with Balaur Data Extractor: GST and BAS quarters, due bills, doubles and missing ABNs, sorting folders of bills, bank matching and accountant packs. Instructions only. It needs the Balaur app and its Claude extension or connector.",
   "author": {
     "name": "Balaur Data",

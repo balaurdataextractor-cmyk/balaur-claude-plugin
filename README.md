@@ -16,6 +16,23 @@ Plugins here:
 | **[Bookkeeping with Balaur](plugins/balaur-guide)** | Instructions only, no programs | Yes, for its jobs |
 | **[To-Do + Gantt Tracker](plugins/todo-gantt-tracker)** | A to-do list with a Gantt chart, built inside Claude for any project | No |
 
+## Plans
+
+Balaur Agents (Claude working with Balaur on your PC, through this plugin or
+the Claude Desktop extension) need the **Business plan or higher**. The free
+trial includes every tool, with 20 agent actions in total. The hosted Balaur
+connector, for filing emailed or sent bills, is available on every plan.
+
+## Ask in one sentence
+
+- "Ask me where my bills are, then read them, check them and make my accountant pack."
+- "Where did the money go this quarter, and what is due?"
+- "Match orders.csv, dockets.csv and invoices.csv in my Documents folder and make my operations pack."
+- "Open sales.xlsx in my Documents folder and make my CEO pack."
+
+Claude reads your files through Balaur first, gives a page estimate before
+anything is read, and Balaur asks Yes or No on screen before deleting.
+
 ## Install
 
 1. Install Balaur Data Extractor on your Windows PC, open it and sign in.

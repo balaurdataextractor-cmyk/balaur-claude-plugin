@@ -1,6 +1,6 @@
 # What Claude can ask Balaur to do
 
-Ask in your own words; Claude picks the right tool. These work with the Balaur extension or plugin while Balaur is open on your Windows PC. What is available depends on your plan, and Balaur tells you before anything that uses pages.
+Ask in your own words; Claude picks the right tool. Balaur Agents need the Business plan or higher (the free trial includes 20 agent actions in total). Claude reads your files through Balaur first. These work with the Balaur extension or plugin while Balaur is open on your Windows PC. What is available depends on your plan, and Balaur tells you before anything that uses pages.
 
 | Job | Say something like |
 |---|---|
@@ -19,7 +19,9 @@ Ask in your own words; Claude picks the right tool. These work with the Balaur e
 | Orders and dockets | "Check my purchase orders against the dockets and invoices" |
 | Tax and logbook | "Show the tax estimate for this client" |
 | Assets and tax calendar | "Which bills look like assets?" |
-| Packs and charts | "Make me an accountant pack" |
+| Six packs | "Make my accountant pack" (also analyst, data scientist, CEO, operations and compliance) |
+| Charts | "Chart spending by month with a trend line" |
+| Delete | "Delete the empty rows" "Remove these sheets" (one Yes on your screen) |
 | Videos and recording | "Make a narrated video of these charts" "Record my screen" |
 | Exports | "Make a Xero file from this sheet" "Make an SAP or Oracle import file" |
 | Watch a folder | "Watch my bills folder" |
